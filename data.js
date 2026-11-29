@@ -1,5 +1,5 @@
 const GARMIN = {
-  "atualizado": "29/11/2026 às 14:15h",
+  "atualizado": "29/11/2026 às 20:26h",
   "hoje": "2026-11-29",
   "body_battery": 56,
   "bb_max": 56,
@@ -45,10 +45,10 @@ const GARMIN = {
   "cardio_feito": false,
   "musculacao_feita": false,
   "minutos_ativos_hoje": 0,
-  "alerta_treino": "",
-  "alerta_treino_urgente": false,
-  "hora_brasilia": 14,
-  "resumo_personal": "📋 Resumo diário — Lorena Almeida (29/11/2026 às 14:15h)\n\n🏋️ Treino do dia: Descanso — só cardio\nMusculação: ❌ ainda não registrada\nCardio (esteira/escada): ❌ ainda não registrado\n\n⚡ Body Battery: 56/100 — ⚡ Moderado — cuidado na intensidade\n😴 Sono: 9.4h · score 58 — ⚡ Sono regular — atenção à intensidade\n❤️ FC repouso: 71 bpm — ⚡ Atenção\n🚶 Passos: 758/7400 (10%) — ⚠️ Muito parada hoje\n🫁 SpO2 mínimo: --% — ✅ Normal\n📊 Estresse médio: 42/100\n🔋 HRV: 26 (NONE)\n🔥 Calorias: 843.0 total (84.0 em exercício + 759.0 em repouso)\n\nOrientação automática: Treino moderado — sem forçar — Sinais de recuperação incompleta. Musculação com carga reduzida · Cardio zona 2 · Sem corrida forte hoje.",
+  "alerta_treino": "Ainda não fez o cardio de hoje (60 min esteira/escada)! Vai lá 💪",
+  "alerta_treino_urgente": true,
+  "hora_brasilia": 20,
+  "resumo_personal": "📋 Resumo diário — Lorena Almeida (29/11/2026 às 20:26h)\n\n🏋️ Treino do dia: Descanso — só cardio\nMusculação: ❌ ainda não registrada\nCardio (esteira/escada): ❌ ainda não registrado\n\n⚡ Body Battery: 56/100 — ⚡ Moderado — cuidado na intensidade\n😴 Sono: 9.4h · score 58 — ⚡ Sono regular — atenção à intensidade\n❤️ FC repouso: 71 bpm — ⚡ Atenção\n🚶 Passos: 758/7400 (10%) — ⚠️ Muito parada hoje\n🫁 SpO2 mínimo: --% — ✅ Normal\n📊 Estresse médio: 42/100\n🔋 HRV: 26 (NONE)\n🔥 Calorias: 843.0 total (84.0 em exercício + 759.0 em repouso)\n\nOrientação automática: Treino moderado — sem forçar — Sinais de recuperação incompleta. Musculação com carga reduzida · Cardio zona 2 · Sem corrida forte hoje.",
   "workout_agendado_data": "2026-11-27",
   "analise_diaria": "• Sono: 📈 de 0.0 para 9.4h (melhorou em relação a ontem)\n• Passos: 📈 de 0 para 758 (melhorou em relação a ontem)\n• Estresse: 📈 de -1 para 42 (piorou em relação a ontem)\n• Calorias totais: 📈 de 129.0 para 843.0 kcal (melhorou em relação a ontem)",
   "ontem_snapshot": {
